@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "c7813974-7f1b-4b69-a2e1-22a1b9480b4a": {
+      "ProjectGuid": "c7813974-7f1b-4b69-a2e1-22a1b9480b4a",
+      "DisplayName": "Paya1401_Q10_SeccondAlgorithm",
+      "ColorIndex": 0
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 1
+}

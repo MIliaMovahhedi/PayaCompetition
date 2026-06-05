@@ -1,0 +1,16 @@
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.exe.config
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.exe
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.pdb
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.AssemblyReference.cache
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.SuggestedBindingRedirects.cache
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.CoreCompileInputs.cache
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.exe
+C:\Users\milia\source\repos\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.pdb
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.exe.config
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.exe
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\bin\Debug\Paya1401_Q6.pdb
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.AssemblyReference.cache
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.SuggestedBindingRedirects.cache
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.csproj.CoreCompileInputs.cache
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.exe
+C:\Users\milia\OneDrive\Desktop\Paya 1401\Paya1401_Q6\Paya1401_Q6\obj\Debug\Paya1401_Q6.pdb

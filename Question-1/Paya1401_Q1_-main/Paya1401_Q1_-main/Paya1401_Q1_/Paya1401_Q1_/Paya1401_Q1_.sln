@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Paya1401_Q1_", "Paya1401_Q1_\Paya1401_Q1_.csproj", "{098AC813-046F-4F5E-B878-8CB4139A717C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{098AC813-046F-4F5E-B878-8CB4139A717C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{098AC813-046F-4F5E-B878-8CB4139A717C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{098AC813-046F-4F5E-B878-8CB4139A717C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{098AC813-046F-4F5E-B878-8CB4139A717C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF9CAAFE-4898-4749-8CE9-8D9745087564}
+	EndGlobalSection
+EndGlobal

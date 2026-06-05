@@ -1,0 +1,8 @@
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\bin\Debug\Paya1401_Q1_.exe.config
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\bin\Debug\Paya1401_Q1_.exe
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\bin\Debug\Paya1401_Q1_.pdb
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\obj\Debug\Paya1401_Q1_.csproj.AssemblyReference.cache
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\obj\Debug\Paya1401_Q1_.csproj.SuggestedBindingRedirects.cache
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\obj\Debug\Paya1401_Q1_.csproj.CoreCompileInputs.cache
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\obj\Debug\Paya1401_Q1_.exe
+C:\Users\milia\source\repos\Paya1401_Q1_\Paya1401_Q1_\obj\Debug\Paya1401_Q1_.pdb

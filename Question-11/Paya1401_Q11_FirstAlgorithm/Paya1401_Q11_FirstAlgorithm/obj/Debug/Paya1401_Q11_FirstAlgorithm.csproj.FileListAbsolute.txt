@@ -1,0 +1,8 @@
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\bin\Debug\Paya1401_Q11_FirstAlgorithm.exe.config
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\bin\Debug\Paya1401_Q11_FirstAlgorithm.exe
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\bin\Debug\Paya1401_Q11_FirstAlgorithm.pdb
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\obj\Debug\Paya1401_Q11_FirstAlgorithm.csproj.AssemblyReference.cache
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\obj\Debug\Paya1401_Q11_FirstAlgorithm.csproj.SuggestedBindingRedirects.cache
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\obj\Debug\Paya1401_Q11_FirstAlgorithm.csproj.CoreCompileInputs.cache
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\obj\Debug\Paya1401_Q11_FirstAlgorithm.exe
+C:\Users\milia\source\repos\Paya1401_Q11_FirstAlgorithm\Paya1401_Q11_FirstAlgorithm\obj\Debug\Paya1401_Q11_FirstAlgorithm.pdb

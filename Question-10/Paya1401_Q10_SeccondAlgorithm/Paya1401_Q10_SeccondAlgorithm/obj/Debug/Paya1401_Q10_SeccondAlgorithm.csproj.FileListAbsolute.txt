@@ -1,0 +1,8 @@
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\bin\Debug\Paya1401_Q10_SeccondAlgorithm.exe.config
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\bin\Debug\Paya1401_Q10_SeccondAlgorithm.exe
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\bin\Debug\Paya1401_Q10_SeccondAlgorithm.pdb
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\obj\Debug\Paya1401_Q10_SeccondAlgorithm.csproj.AssemblyReference.cache
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\obj\Debug\Paya1401_Q10_SeccondAlgorithm.csproj.SuggestedBindingRedirects.cache
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\obj\Debug\Paya1401_Q10_SeccondAlgorithm.csproj.CoreCompileInputs.cache
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\obj\Debug\Paya1401_Q10_SeccondAlgorithm.exe
+C:\Users\milia\source\repos\Paya1401_Q10_SeccondAlgorithm\Paya1401_Q10_SeccondAlgorithm\obj\Debug\Paya1401_Q10_SeccondAlgorithm.pdb
